@@ -1,0 +1,4 @@
+git init - initialise github repo
+git add Readme.md -> add a readme.md
+git commit - staging area 
+git add . - staging of untrackedfiles
